@@ -38,6 +38,22 @@ options:
   --oneimage ONEIMAGE  give full path to the r-band image name to run on just one image
 ```
 
+## Testing on Laptop
+Running from coadd directory
+```
+/Users/rfinn/research/HalphaGroups/coadd_webpage_test/testweb
+```
+
+Testing on one image:
+```
+python ~/github/halpha-groups/python/build_web_coadds.py --coaddir /Users/rfinn/research/HalphaGroups/coadd_webpage_test/testweb --psfdir /Users/rfinn/research/HalphaGroups/coadd_webpage_test/allpsf --oneimage UAT-172.179+09.063-HDI-20150418-NRGb137-h01-R.fits
+```
+
+The output directory is set automatically to:
+
+```
+outdir = outpathbase+'/html_dev/coadds/'
+```
 # Dev
 - Current program makes a subdirectory for each pointing.  (sibdirectories already exist for MOSAIC data).
 - need a program to gather all of the coadds (R, r, Halpha, and corresponding weight images) to one directory `allcoadds`
