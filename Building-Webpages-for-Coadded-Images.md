@@ -55,6 +55,11 @@ The output directory is set automatically to be `html_dev/coadds`, one directory
 outpathbase = os.path.abspath(os.path.join(coadd_dir, os.pardir))
 outdir = outpathbase+'/html_dev/coadds/'
 ```
+
+### Viewing results
+```
+open ../html_dev/coadds/UAT-172.179+09.063-HDI-20150418-NRGb137-h01/UAT-172.179+09.063-HDI-20150418-NRGb137-h01.html
+```
 # Dev
 - Current program makes a subdirectory for each pointing.  (sibdirectories already exist for MOSAIC data).
 - need a program to gather all of the coadds (R, r, Halpha, and corresponding weight images) to one directory `allcoadds`
