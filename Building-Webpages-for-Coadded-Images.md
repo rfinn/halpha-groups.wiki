@@ -49,9 +49,10 @@ Testing on one image:
 python ~/github/halpha-groups/python/build_web_coadds.py --coaddir /Users/rfinn/research/HalphaGroups/coadd_webpage_test/testweb --psfdir /Users/rfinn/research/HalphaGroups/coadd_webpage_test/allpsf --oneimage UAT-172.179+09.063-HDI-20150418-NRGb137-h01-R.fits
 ```
 
-The output directory is set automatically to:
+The output directory is set automatically to be `html_dev/coadds`, one directory up from coadd directory:
 
 ```
+outpathbase = os.path.abspath(os.path.join(coadd_dir, os.pardir))
 outdir = outpathbase+'/html_dev/coadds/'
 ```
 # Dev
